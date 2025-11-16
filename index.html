@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unity SACCO | Community Savings and Credit</title>
+
+  <!-- ✅ Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Reset and Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    /* 🌅 Hero Section */
+    .hero {
+      position: relative;
+      background: url('sacco-bg.jpg') center/cover no-repeat;
+      height: 85vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 15px 0 25px;
+    }
+
+    /* 💰 Services Section */
+    #services .card {
+      border: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #services .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* 🧩 About Section */
+    #about img {
+      border-radius: 10px;
+    }
+
+    /* 📋 Membership Section */
+    #membership {
+      background-color: #e9f5ff;
+      padding: 70px 0;
+    }
+
+    #membership h2 {
+      color: #0d6efd;
+    }
+
+    /* 📬 Contact Section */
+    #contact form input,
+    #contact form textarea {
+      border-radius: 10px;
+    }
+
+    /* ⚓ Footer */
+    footer {
+      background-color: #0d6efd;
+      color: white;
+      padding: 20px 0;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+/* 🌄 Hero Section with Background Image */
+.hero {
+  position: relative;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+/* The background image */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%); /* darkens the image slightly */
+  z-index: 0;
+}
+
+/* Text content above the image */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+.hero a {
+  z-index: 1;
+}
+
+
+  </style>
+</head>
+
+<body>
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#">Unity SACCO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#membership">Membership</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!-- ✅ Hero Section -->
+<section id="hero" class="hero">
+    <img src="b4dc319d648e2fc8937ca71411626eea.jpg" 
+         alt="Unity Community Background" 
+         class="hero-bg">
+    <div class="hero-content text-center">
+      <h1>Welcome to Unity SACCO</h1>
+      <p>Together, we build stronger bonds and a brighter future for everyone.</p>
+      <a href="#about" class="btn btn-light btn-lg mt-3">Learn More</a>
+    </div>
+  </section>
+  
+
+  <!-- ✅ About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img src="6b00ba92af4ba3183c1d4b2da81e69b0.jpg" alt="About SACCO" class="img-fluid shadow">
+        </div>
+        <div class="col-md-6">
+          <h2 class="fw-bold mb-3 text-primary">About Unity SACCO</h2>
+          <p>Unity SACCO is a community-based cooperative organization focused on improving financial stability and inclusion for our members. We provide access to affordable loans, secure savings, and financial literacy programs.</p>
+          <p>Founded in 2015, we have helped hundreds of families and entrepreneurs achieve their financial goals through trust, transparency, and teamwork.</p>
+          <a href="#membership" class="btn btn-primary mt-3">Join Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Services Section -->
+  <section id="services" class="py-5 text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="1ff6a3ad13af9078cc0dbc36aadcf379.jpg" class="card-img-top" alt="Savings">
+            <div class="card-body">
+              <h5 class="card-title">Savings Accounts</h5>
+              <p class="card-text">Grow your wealth with secure and flexible savings options designed for members’ financial goals.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="75fb7ed50972068703274f8345f50c49.jpg" class="card-img-top" alt="Loans">
+            <div class="card-body">
+              <h5 class="card-title">Affordable Loans</h5>
+              <p class="card-text">Access quick and low-interest loans to support your business, education, or personal needs.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <img src="cf3f2e78d0a444ae794dac0ec36d5345.jpg" class="card-img-top" alt="Investment">
+            <div class="card-body">
+              <h5 class="card-title">Investment Opportunities</h5>
+              <p class="card-text">Join community-driven investment projects that deliver reliable returns and social impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Membership Section -->
+  <section id="membership">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Become a Member</h2>
+      <p class="lead mb-4">Joining Unity SACCO means being part of a trusted family that values growth and financial freedom.</p>
+      <ul class="list-unstyled">
+        <li>✔️ Open to all community members aged 18 and above</li>
+        <li>✔️ Easy account opening process</li>
+        <li>✔️ Transparent and member-focused services</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary mt-4">Apply Now</a>
+    </div>
+  </section>
+
+ <!-- ✅ Contact Section -->
+<section id="contact" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Contact Us</h2>
+      <p>We’d love to hear from you! Send us a message or visit our offices for inquiries.</p>
+      <div class="row justify-content-center mt-4">
+        <div class="col-md-8">
+          <!-- ✅ FormSubmit Form -->
+          <form action="https://formsubmit.co/isaaczisriz5@gmail.com" method="POST">
+            <!-- Hidden FormSubmit Options -->
+            <input type="hidden" name="_subject" value="New Membership Request from Unity SACCO">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="box">
+  
+            <div class="mb-3">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <textarea name="message" class="form-control" rows="4" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary px-4">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+      
+
+  <!-- ✅ Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">© 2025 Unity SACCO. All Rights Reserved.</p>
+      <div>
+        <a href="#">Facebook</a> | 
+        <a href="#">Twitter</a> | 
+        <a href="#">Instagram</a> | 
+        <a href="mailto:unitysacco@example.com">Email Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
